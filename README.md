@@ -17,7 +17,7 @@ Wtyczka do Blendera, która wczytuje statki z **Kerbal Space Program 1** prosto 
 
 Potrzebny jest Blender 5.0 lub nowszy (sprawdzone na 5.3).
 
-1. Pobierz `ksp_druk3d-1.2.1.zip` z zakładki **Releases**.
+1. Pobierz [ksp_druk3d-1.2.1.zip](https://github.com/JamJamJemeu/ksp-druk3d/raw/main/pobierz/ksp_druk3d-1.2.1.zip). Nie rozpakowuj go.
 2. W Blenderze: **Edit → Preferences → Get Extensions → strzałka w prawym górnym rogu → Install from Disk** i wskaż plik zip.
 3. W widoku 3D wciśnij **N** i otwórz zakładkę **KSP**.
 
