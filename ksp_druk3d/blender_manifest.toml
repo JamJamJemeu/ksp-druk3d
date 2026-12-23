@@ -1,0 +1,13 @@
+schema_version = "1.0.0"
+id = "ksp_druk3d"
+version = "1.2.1"
+name = "KSP Druk 3D"
+tagline = "Statki z Kerbal Space Program prosto do druku 3D"
+maintainer = "JamJamJemeu"
+type = "add-on"
+tags = ["Import-Export", "Mesh"]
+blender_version_min = "5.0.0"
+license = ["SPDX:GPL-2.0-or-later"]
+
+[permissions]
+files = "Czyta statki i modele z KSP, zapisuje pliki STL"
